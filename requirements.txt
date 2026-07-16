@@ -1,0 +1,25 @@
+# Web framework
+fastapi
+uvicorn
+
+# HTTP requests
+requests
+
+# Environment variable loading from .env
+python-dotenv
+
+# Google Cloud Text-to-Speech (fallback TTS engine)
+google-cloud
+google-cloud-texttospeech
+
+# Gemini TTS (primary TTS engine)
+google-genai
+
+# Language detection fallback (used only when language_code is missing/unrecognised)
+langdetect
+
+# Audio processing
+pydub
+
+# Image processing
+Pillow
